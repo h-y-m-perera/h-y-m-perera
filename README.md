@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align = "center">Hey ! I am Yenuli Perera</h1>
+<h3 align = "center">On the path become a QA Engineer</h3>
 
-<!--
-**h-y-m-perera/h-y-m-perera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 I'm currently learning 
+- Java web development
 
-Here are some ideas to get you started:
+### 🎓Education
+- B.Sc(Hons) in Software Engineering - Birmingham City University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### I'm currently working on
+- [E commerce web application for a clothing shop]
+
+### 📬 How to reach me
+- yenuliperera485@gmail.com
+
+### 🧰 Languages and Tools
+<p align = "left">
+  <img src = "https://skillicons.dev/icons?i=html,css,php,java,mysql,arduino,vscode,idea"/>
+</p>
